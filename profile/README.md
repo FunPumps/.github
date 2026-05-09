@@ -1,124 +1,115 @@
-# FunPumps — Project Full Transparency Information: RugCheck Label & Vesting Clarifications
+# FunPumps
 
-I create parody “story tokens” from real-world moments. This page documents two corrections I’ve requested from **RugCheck.xyz** across the  token pages and provides public proof for reviewers, indexers, and the community.
+FunPumps creates parody story tokens from real-world moments, internet culture, events, and headlines.
 
----
+Each token is a creative on-chain memento, not an investment product, promise of profit, or official affiliation with any person, brand, event, or organization referenced.
 
-## 🎯 Purpose
+## Canonical Links
 
-> **I create meme tokens from events, stories, and history in the making. Every headline is a chance to mint culture on the blockchain.**
+- Hub: https://linktr.ee/funpumps
 
-**What that means:** FunPumps captures timely moments and “blockchains” them as **Blockchain Story Tokens** (BSTs) — portable, tradable mementos of culture. The goal is to preserve the moment, make it remixable in art and community, and keep a transparent on-chain record for life.
+If a site, profile, token, or contact method is not linked from the canonical hub, treat it as unverified.
 
----
+## What FunPumps Is
 
-## 🕹️ Future Use (Game/Utility)
+FunPumps is a blockchain-based art and story project.
 
-I’m exploring a **interactive project** where all FunPumps **Blockchain Story Tokens** can be used for perks, access, or utilities. Design is evolving; utility details will be shared when prototypes are ready. For now, BSTs serve as culture mints and community receipts.
+The goal is to capture timely moments as Blockchain Story Tokens: portable, tradable creative records of culture that can be collected, remixed, archived, and referenced by the community.
 
----
+## What FunPumps Is Not
 
-## 📌 Page Nav (Read First)
+FunPumps is not:
 
-- **Canonical hub:** https://linktr.ee/funpumps  
-- **Official email:** `contact@funpumps.com`  
-- **Creator email:** `funpumpster@funpumps.com`
+- Financial advice.
+- Investment advice.
+- A promise of profit.
+- A guaranteed utility platform.
+- Affiliated with people, brands, celebrities, or events referenced by parody tokens.
+- A custody service, staking platform, or token recovery service.
 
-> If you see any other “official site” or email listed elsewhere, please consider it outdated. Use the Linktree above as the single source of truth.
+## Token Directory
 
----
-
-## 🎯 What Needs Correction on RugCheck
-
-**Affected tokens (Solana / pump.fun mints):**
-- **FunPumps (funpumps)** — `9ccBmWMrnjcwuXTbCU3Jd2rGh6B98L59zMkAnYyspump`
-- **Bored Leo Yacht Club (BLEO)** — `DRkHomsTYL7AHH5LyQ8Mz6nfZDV8E3mUCEpsUXoFpump`
-- **No Cap For You (NoCap)** — `DUpfRKundZTG2TYpGQ7xFkqtaAcSoG6yZ4AU34GCpump`
-- **Blood Moon Eclipse (BME)** — `4YQD2Swtw9z6eETTKmkQA38zEW1QmwYyMxekLNeCpump`
-
-**Creator wallet to review:**  
-`AFjBpx86nDunsPNRiB7KEyunpopgZHYJDsc3g9Jo5LVu`
-
-### Issue 1 — “Creator: Rugger” label
-RugCheck currently labels my token creator address as a **“rugger.”** I believe this is incorrect and have requested a review/removal if it stems from heuristics rather than any verifiable rug event.
-
-### Issue 2 — Vesting shown as “Single holder ownership”
-On the **FunPumps** page, RugCheck displays a **“Single holder ownership ~25.54%.”**  
-Those tokens are **locked/vested**, not liquid discretionary supply.
-
----
-
-## 🔒 Proof of Locked/Vested Tokens (FunPumps)
-
-- **Public vesting certificate (FunPumps):**  
-  https://tools.smithii.io/token-vesting-certificate/funpumps
-
-- **Locked token account (holding the vested balance):**  
-  `FMFfWSjeNSH8AnGgZ2e5j216Vr59KmUS72TpjKcpmTce`
-
-  https://solscan.io/tx/VkcaBMSrHH9LWAHYRBBAmfjPbogGBh533tB3u2vntcW9gtC7TBWLAetN96hD75bEPktYotY3Zj8xx2WQsqCvRxs
-
-- **Public vesting certificate (BLEO):**  
-  https://tools.smithii.io/token-vesting-certificate/funpumps-BLEO
-
-- **Locked token account (holding the vested balance):**  
-  `8BZKA3U4rUCDe1qwwag3dUKQvfAyCkGjWzGEAZQTKNsn`
-
-  https://solscan.io/tx/3mmsCR3zvcuemnyQMDCd1naRqnT93t7vUCgyBT5rV3ZePE2k6SQCSPKoGJQPC7YQgDsiSryZ1ZKGo2PG7pC9gDcr
-
-**Request to indexers:** Please label the above balance as **“Locked/Vested (Smithii Token Locker)”** rather than counting it as unrestricted single-holder ownership.
-
----
-
-## 📚 Fully Updated FunPumps Token Directory (Quick Links)
-
-| # | Token | Ticker | Mint (pump.fun) | pump.fun |
-|---:|------|:------:|------------------|---------|
-| 0 | FunPumps (Official) | funpumps | `9ccBmWMrnjcwuXTbCU3Jd2rGh6B98L59zMkAnYyspump` | https://pump.fun/coin/9ccBmWMrnjcwuXTbCU3Jd2rGh6B98L59zMkAnYyspump |
+| # | Token | Ticker | Mint | pump.fun |
+|---|-------|--------|------|----------|
+| 0 | FunPumps | funpumps | `9ccBmWMrnjcwuXTbCU3Jd2rGh6B98L59zMkAnYyspump` | https://pump.fun/coin/9ccBmWMrnjcwuXTbCU3Jd2rGh6B98L59zMkAnYyspump |
 | 1 | Bored Leo Yacht Club | BLEO | `DRkHomsTYL7AHH5LyQ8Mz6nfZDV8E3mUCEpsUXoFpump` | https://pump.fun/coin/DRkHomsTYL7AHH5LyQ8Mz6nfZDV8E3mUCEpsUXoFpump |
 | 2 | No Cap For You | NoCap | `DUpfRKundZTG2TYpGQ7xFkqtaAcSoG6yZ4AU34GCpump` | https://pump.fun/coin/DUpfRKundZTG2TYpGQ7xFkqtaAcSoG6yZ4AU34GCpump |
 | 3 | Blood Moon Eclipse | BME | `4YQD2Swtw9z6eETTKmkQA38zEW1QmwYyMxekLNeCpump` | https://pump.fun/coin/4YQD2Swtw9z6eETTKmkQA38zEW1QmwYyMxekLNeCpump |
 
-> For FunPumps (funpumps) token charts and scanners (DEXScreener, DEXTools, GeckoTerminal, GoPlus, RugCheck), please refer to the Linktree hub.
----
+## Transparency Notes
 
-## 🧭 Community & Contacts
+Creator wallet for review:
 
-- X (project): `@FunPumps_X`  
-- X (creator): `@FunPumpster`  
-- Telegram: `@FunPumpsEntryPortaL` (entry), `@FunPumps_TG` (channel)  
-- Instagram: `@funpumps_ig`  
-- YouTube: `@FunPumps`  
-- TikTok: `funpumps_tt`  
-- Facebook Pages: `@FunPumps`, `@FunPumpster`  
+`AFjBpx86nDunsPNRiB7KEyunpopgZHYJDsc3g9Jo5LVu`
 
-Primary contact: `contact@funpumps.com`  
-Creator contact: `funpumpster@funpumps.com`
+FunPumps maintains this page to make token links, creator references, vesting evidence, and correction requests easy for reviewers, indexers, and community members to verify.
 
----
+## RugCheck / Indexer Review Requests
 
-## ⚖️ Ownership & Attribution
+FunPumps has requested review of two scanner/indexer issues:
 
-- **Stories, names, and likenesses** referenced in headlines remain the property of their respective owners.  
-- **FunPumps artwork, mascots, and “Blockchain Story Tokens” designs** are the property of FunPumps (all rights reserved unless otherwise noted).  
-- I am **not affiliated, endorsed, or sponsored** by any people/brands referenced in news moments.
+1. Creator risk labeling applied to the creator wallet.
+2. Locked or vested balances being displayed as unrestricted single-holder ownership.
 
----
+These notes are provided for transparency and should be reviewed against public Solana transaction data.
 
-## 🙏 Acknowledgment
-I value **RugCheck’s** role in Solana safety and appreciate their review. If additional proof (signed message, TX links) is helpful, I’m happy to provide it.
+## Locked / Vested Token Evidence
 
----
+### FunPumps
 
-## ⚠️ Disclaimer
-Nothing here is financial, investment, or legal advice. Do your own research (**DYOR**).
+Vesting certificate:
 
----
+https://tools.smithii.io/token-vesting-certificate/funpumps
 
-## 🔁 Updates
-This page **may be updated periodically** to reflect the most current links, addresses, certificates, and clarifications.
+Locked token account:
 
----
+`FMFfWSjeNSH8AnGgZ2e5j216Vr59KmUS72TpjKcpmTce`
 
-## 📢 Blockchain-Based Project Notice (NFA)
-FunPumps is a **blockchain-based art/story project**. All tokens, posts, and materials are creative works and on-chain records. **Nothing shown, said, or implied here should be construed as financial, investment, tax, or legal advice.** No promises of profit or token value. Participation is at your own risk. **NFA — DYOR.**
+Transaction:
+
+https://solscan.io/tx/VkcaBMSrHH9LWAHYRBBAmfjPbogGBh533tB3u2vntcW9gtC7TBWLAetN96hD75bEPktYotY3Zj8xx2WQsqCvRxs
+
+### BLEO
+
+Vesting certificate:
+
+https://tools.smithii.io/token-vesting-certificate/funpumps-BLEO
+
+Locked token account:
+
+`8BZKA3U4rUCDe1qwwag3dUKQvfAyCkGjWzGEAZQTKNsn`
+
+Transaction:
+
+https://solscan.io/tx/3mmsCR3zvcuemnyQMDCd1naRqnT93t7vUCgyBT5rV3ZePE2k6SQCSPKoGJQPC7YQgDsiSryZ1ZKGo2PG7pC9gDcr
+
+Request to indexers:
+
+Please review whether these balances should be labeled as locked or vested rather than unrestricted single-holder ownership.
+
+## Future Utility
+
+FunPumps may explore lightweight utilities for Blockchain Story Tokens, such as:
+
+- Token profile pages.
+- Holder-access pages.
+- Meme and media kits.
+- Story archives.
+- Community badges.
+- Token-gated creative tools.
+
+No future utility is guaranteed until it is deployed, documented, and publicly verifiable.
+
+## Contacts
+
+- Telegram entry: `@FunPumpsEntryPortaL`
+- Telegram channel: `@FunPumps_TG`
+- Instagram: `@funpumps_ig`
+
+## Disclaimer
+
+FunPumps is a creative blockchain project. Tokens, posts, artwork, and materials are creative works and on-chain records.
+
+Nothing here is financial, investment, tax, or legal advice. There are no promises of profit, price, liquidity, future utility, exchange listing, or token value.
+
+Participation is at your own risk. DYOR.
